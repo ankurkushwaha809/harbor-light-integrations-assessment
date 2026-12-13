@@ -1,0 +1,332 @@
+[
+ {
+  "id": 500961,
+  "contactId": 10370,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:00:09Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 10.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 10.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:00:09Z"
+ },
+ {
+  "id": 500959,
+  "contactId": 10364,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:00:27Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 1000.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 1000.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:00:27Z"
+ },
+ {
+  "id": 500960,
+  "contactId": 10229,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:00:34Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:00:34Z"
+ },
+ {
+  "id": 500953,
+  "contactId": 10425,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:00:56Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 25.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 25.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:00:56Z"
+ },
+ {
+  "id": 500965,
+  "contactId": 10151,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:01:55Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 15.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 15.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:01:55Z"
+ },
+ {
+  "id": 500962,
+  "contactId": 10007,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:02:08Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 500.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 500.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:02:08Z"
+ },
+ {
+  "id": 500963,
+  "contactId": 10178,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:02:10Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 150.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 150.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:02:10Z"
+ },
+ {
+  "id": 500956,
+  "contactId": 10140,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:02:28Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:02:28Z"
+ },
+ {
+  "id": 500955,
+  "contactId": 10352,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:02:38Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:02:38Z"
+ },
+ {
+  "id": 500964,
+  "contactId": 10048,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:02:53Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 30.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 30.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:02:53Z"
+ },
+ {
+  "id": 500966,
+  "contactId": 10254,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:03:05Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 15.0,
+  "designations": [
+   {
+    "projectId": 105,
+    "amount": 15.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:03:05Z"
+ },
+ {
+  "id": 500958,
+  "contactId": 10321,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:03:28Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 75.0,
+  "designations": [
+   {
+    "projectId": 105,
+    "amount": 75.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:03:28Z"
+ },
+ {
+  "id": 500957,
+  "contactId": 10152,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:03:42Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 250.0,
+  "designations": [
+   {
+    "projectId": 105,
+    "amount": 250.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:03:42Z"
+ },
+ {
+  "id": 500967,
+  "contactId": 10366,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:03:42Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 30.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 30.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:03:42Z"
+ },
+ {
+  "id": 500954,
+  "contactId": 10216,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-10-18T14:03:46Z",
+  "batch": {
+   "name": "PAYOUT-20261018",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-10-18T14:00:00Z"
+  },
+  "giftDate": "2026-10-18",
+  "amount": 120.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 120.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-10-18T14:03:46Z"
+ }
+]

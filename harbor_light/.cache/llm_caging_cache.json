@@ -1,0 +1,112 @@
+{
+  "a050d05a08f831277972bdf5769c78fa185bf0daaa48159061e78f5b2b1947cd": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "No matching contact or household found for Andre Davis in Mount Pleasant, SC."
+  },
+  "fd56b5af6a3a8f26b67be7ddcf4be58394d2905235c5173ddbe9803551c94eda": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "No matching contact found for Luis Edwards; existing Edwards contacts in Savannah and elsewhere have different first names and addresses."
+  },
+  "08a4d95e14e164abb812edb65109a83aa55a4df7bb8980f2859d2576737f7601": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "Multiple candidates share the common name William Miller, but none match the Savannah, GA address."
+  },
+  "07750375f49890a7cb0ce028561e9d2fa48ffa77d521de9c86de9fe4e22c715c": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "No matching candidates found with the last name Ross or matching address in Charleston, SC."
+  },
+  "b85ed95cde9f91092b0763130164e4e6a04c1337c77023c63077fe5964ff255b": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "No matching contact found for William Murphy at the provided Charlotte, NC address."
+  },
+  "bc888fa6cf47b9a04bc6af75f343d62b969c22abe8b79b295aa6efa376f82a53": {
+    "suggestedContactId": 10323,
+    "matchConfidence": "High",
+    "matchReason": "Exact address match and Kate is a standard nickname for Katherine Sanders."
+  },
+  "73769621bae133cd1cdd5a4e35b04d0407a51718dff28adf3a634570605dba82": {
+    "suggestedContactId": 10221,
+    "matchConfidence": "Review",
+    "matchReason": "Exact name match for Patricia Long, but check address in Savannah, GA does not match record in Mount Pleasant, SC."
+  },
+  "1d36d25acaaee74e35772a67fda2433c601e3dd31bfc7686c946fa9464726fd0": {
+    "suggestedContactId": 10069,
+    "matchConfidence": "Review",
+    "matchReason": "Check payer Rebecca White does not match reply card contact Nancy Brooks; review for third-party payment or mismatched card."
+  },
+  "594ae42476c28367a10be4ec0969f10e86416df17375bdc95b783299d225ea0e": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "No matching contact found for Daniel Martinez in Jacksonville, FL."
+  },
+  "ad8ce2b6b21cb76fd67e4ef60a144172c51c2056bd19263641963bc0b12b284a": {
+    "suggestedContactId": 10199,
+    "matchConfidence": "Review",
+    "matchReason": "Exact name match for Edward Rogers, but payer address in Summerville, SC differs from CRM address in Savannah, GA."
+  },
+  "3a8a09c901f9af3f5e95658541b1b1f404f7ec0dd88e2b1a21704a3e39bd34e9": {
+    "suggestedContactId": 10305,
+    "matchConfidence": "Review",
+    "matchReason": "Exact name match for Karen Miller, but the check address in Atlanta, GA differs from the candidate profile in Charleston, SC."
+  },
+  "bf053de9bcd117b116acead98f1f5be7b3bc7d31fb9c987f9b54953ec1b4ca34": {
+    "suggestedContactId": 10374,
+    "matchConfidence": "Review",
+    "matchReason": "Exact name match for Andre Miller, but the address differs (Columbia, SC vs. Atlanta, GA)."
+  },
+  "d9ac28cdf3c89e3d983349d20f352a0538f8901398dd274de8537a8a589d9cff": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "Payer Ronald Patel conflicts with reply card contact Steven & Michelle Smith (10052) and does not match any existing candidate."
+  },
+  "359c6bbabb4018ee36ac55732e760c626d80287097f950c9a5c0e2a93ee300f9": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "No matching candidate found for Jennifer Kowalski at the provided Charlotte address."
+  },
+  "6807ec84d74c5dd5a9951525868386e0209d1b58061db676a32977a211ce69cd": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "Check payer Paul Reed does not match reply card ID 10158 or any existing candidate records."
+  },
+  "c08bcc04c4c1dcd2913bc4bb8eecd4dab910ca736f1658ff80b5f203afdc47c0": {
+    "suggestedContactId": 10387,
+    "matchConfidence": "Review",
+    "matchReason": "Exact name match for Ruth Parker, but the address in Wilmington, NC differs from existing records; review for a possible address update or new donor."
+  },
+  "dcb57e548b7905edea3630b45cdc829ff32cc10b46fb08960e765235bb42f857": {
+    "suggestedContactId": 10109,
+    "matchConfidence": "Review",
+    "matchReason": "Exact name match for Linda Hughes in NC, but Wilmington address differs from Charlotte address on file."
+  },
+  "63ca471d5938ad54c9b5a427bce69e5e7c6232751b29d526dfeed01d2fd26d0b": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "No candidate matches Gregory Collins or the Savannah, GA address."
+  },
+  "07e01e92832ae7fa8a96e3644cdd6c5713677ba512c5f598ff27cac75f1d1d68": {
+    "suggestedContactId": 10005,
+    "matchConfidence": "High",
+    "matchReason": "Exact name and address match with Gregory Baker, overriding the mismatched reply card."
+  },
+  "fe3eb8e0365376e5b24686f3425cc3c9a8a055c85dc4a7ddac397b295efa61f3": {
+    "suggestedContactId": 10324,
+    "matchConfidence": "Review",
+    "matchReason": "Address matches Ronald & Grace Harris, but check is from business Harris Plumbing LLC; review whether to credit household or create an organization record."
+  },
+  "64fbb4c3ea5515f0e8ad83d8b04d2c84e53dda3c6be038dd3b1dfe2f583bddec": {
+    "suggestedContactId": null,
+    "matchConfidence": "New",
+    "matchReason": "No matching contact found for Deborah Moore in Charlotte, NC."
+  },
+  "2f15170fcf7aed62dd1bbf005a3b45440a9945efe122044ef37b0b96511cab80": {
+    "suggestedContactId": 10197,
+    "matchConfidence": "Review",
+    "matchReason": "Payer is Hill Family Dentistry at the exact same address as Charles Hill; staff review needed to confirm business/household linkage."
+  }
+}

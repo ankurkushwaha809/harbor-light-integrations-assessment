@@ -1,0 +1,65 @@
+[
+ {
+  "id": 101,
+  "name": "General Fund",
+  "externalAccountingCode": "4000",
+  "isRestricted": false,
+  "createdDate": "2019-01-01"
+ },
+ {
+  "id": 102,
+  "name": "Food Pantry",
+  "externalAccountingCode": "4100",
+  "isRestricted": true,
+  "createdDate": "2019-01-01"
+ },
+ {
+  "id": 103,
+  "name": "Family Shelter",
+  "externalAccountingCode": "4200",
+  "isRestricted": true,
+  "createdDate": "2019-01-01"
+ },
+ {
+  "id": 104,
+  "name": "Youth Programs",
+  "externalAccountingCode": "4300",
+  "isRestricted": true,
+  "createdDate": "2020-03-01"
+ },
+ {
+  "id": 105,
+  "name": "Capital Campaign - New Shelter Wing",
+  "externalAccountingCode": "4500",
+  "isRestricted": true,
+  "createdDate": "2024-09-01"
+ },
+ {
+  "id": 106,
+  "name": "Christmas Appeal",
+  "externalAccountingCode": "4600",
+  "isRestricted": false,
+  "createdDate": "2021-10-01"
+ },
+ {
+  "id": 107,
+  "name": "Missions Partners",
+  "externalAccountingCode": "4700",
+  "isRestricted": true,
+  "createdDate": "2021-01-01"
+ },
+ {
+  "id": 108,
+  "name": "Endowment",
+  "externalAccountingCode": "4900",
+  "isRestricted": true,
+  "createdDate": "2022-06-01"
+ },
+ {
+  "id": 109,
+  "name": "Hurricane Relief 2026",
+  "externalAccountingCode": null,
+  "isRestricted": true,
+  "createdDate": "2026-10-08"
+ }
+]

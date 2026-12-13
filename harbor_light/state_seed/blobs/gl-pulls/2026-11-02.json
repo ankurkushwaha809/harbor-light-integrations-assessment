@@ -1,0 +1,1586 @@
+[
+ {
+  "id": 502098,
+  "contactId": 10338,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T14:02:07Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 250.0,
+  "designations": [
+   {
+    "projectId": 104,
+    "amount": 250.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T14:02:07Z"
+ },
+ {
+  "id": 502124,
+  "contactId": 10428,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T14:35:45Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 500.0,
+  "designations": [
+   {
+    "projectId": 107,
+    "amount": 500.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T14:35:45Z"
+ },
+ {
+  "id": 502130,
+  "contactId": 10058,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T14:36:27Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 75.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 75.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T14:36:27Z"
+ },
+ {
+  "id": 502135,
+  "contactId": 10229,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T14:38:30Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 25.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 25.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T14:38:30Z"
+ },
+ {
+  "id": 502136,
+  "contactId": 10171,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T14:41:17Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 20.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 20.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T14:41:17Z"
+ },
+ {
+  "id": 502110,
+  "contactId": 10144,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T14:56:16Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 30.0,
+  "designations": [
+   {
+    "projectId": 104,
+    "amount": 30.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T14:56:16Z"
+ },
+ {
+  "id": 502122,
+  "contactId": 10064,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T14:57:29Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 35.0,
+  "designations": [
+   {
+    "projectId": 104,
+    "amount": 35.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T14:57:29Z"
+ },
+ {
+  "id": 502103,
+  "contactId": 10201,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T15:03:24Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 25.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 25.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:03:24Z"
+ },
+ {
+  "id": 502076,
+  "contactId": 10283,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:08Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 60.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 60.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:08Z"
+ },
+ {
+  "id": 502079,
+  "contactId": 10385,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:11Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 60.0,
+  "designations": [
+   {
+    "projectId": 107,
+    "amount": 60.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:11Z"
+ },
+ {
+  "id": 502068,
+  "contactId": 10025,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:15Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 60.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 60.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:15Z"
+ },
+ {
+  "id": 502095,
+  "contactId": 10093,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:17Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 75.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 75.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:17Z"
+ },
+ {
+  "id": 502072,
+  "contactId": 10203,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:22Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 106,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:22Z"
+ },
+ {
+  "id": 502086,
+  "contactId": 10245,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:29Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 150.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 150.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:29Z"
+ },
+ {
+  "id": 502080,
+  "contactId": 10110,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:42Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 120.0,
+  "designations": [
+   {
+    "projectId": 106,
+    "amount": 120.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:42Z"
+ },
+ {
+  "id": 502074,
+  "contactId": 10148,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:48Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:48Z"
+ },
+ {
+  "id": 502093,
+  "contactId": 10052,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:48Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 15.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 15.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:48Z"
+ },
+ {
+  "id": 502088,
+  "contactId": 10260,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:10:55Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 25.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 25.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:10:55Z"
+ },
+ {
+  "id": 502087,
+  "contactId": 10064,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:11:09Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 40.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 40.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:11:09Z"
+ },
+ {
+  "id": 502078,
+  "contactId": 10280,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:11:21Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 25.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 25.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:11:21Z"
+ },
+ {
+  "id": 502092,
+  "contactId": 10036,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:11:21Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 1000.0,
+  "designations": [
+   {
+    "projectId": 107,
+    "amount": 1000.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:11:21Z"
+ },
+ {
+  "id": 502083,
+  "contactId": 10380,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:11:40Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 250.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 250.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:11:40Z"
+ },
+ {
+  "id": 502085,
+  "contactId": 10293,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:11:50Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 40.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 40.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:11:50Z"
+ },
+ {
+  "id": 502073,
+  "contactId": 10382,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:12:00Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 10.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 10.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:12:00Z"
+ },
+ {
+  "id": 502081,
+  "contactId": 10112,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:12:04Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:12:04Z"
+ },
+ {
+  "id": 502075,
+  "contactId": 10246,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:12:09Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 75.0,
+  "designations": [
+   {
+    "projectId": 105,
+    "amount": 75.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:12:09Z"
+ },
+ {
+  "id": 502091,
+  "contactId": 10167,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:12:13Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 25.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 25.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:12:13Z"
+ },
+ {
+  "id": 502094,
+  "contactId": 10118,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:12:23Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 250.0,
+  "designations": [
+   {
+    "projectId": 106,
+    "amount": 250.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:12:23Z"
+ },
+ {
+  "id": 502082,
+  "contactId": 10301,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:12:25Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 250.0,
+  "designations": [
+   {
+    "projectId": 105,
+    "amount": 250.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:12:25Z"
+ },
+ {
+  "id": 502070,
+  "contactId": 10349,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:12:29Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:12:29Z"
+ },
+ {
+  "id": 502077,
+  "contactId": 10311,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:12:44Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 200.0,
+  "designations": [
+   {
+    "projectId": 105,
+    "amount": 200.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:12:44Z"
+ },
+ {
+  "id": 502089,
+  "contactId": 10260,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:12:49Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 105,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:12:49Z"
+ },
+ {
+  "id": 502084,
+  "contactId": 10238,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:13:23Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 1000.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 1000.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:13:23Z"
+ },
+ {
+  "id": 502090,
+  "contactId": 10163,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:13:47Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 75.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 75.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:13:47Z"
+ },
+ {
+  "id": 502069,
+  "contactId": 10013,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:13:56Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 35.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 35.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:13:56Z"
+ },
+ {
+  "id": 502071,
+  "contactId": 10011,
+  "giftType": "Credit",
+  "transactionSource": "Online",
+  "createdDateTimeUtc": "2026-11-02T15:13:59Z",
+  "batch": {
+   "name": "PAYOUT-20261102",
+   "batchType": "OnlinePayout",
+   "depositDate": null,
+   "payoutArrivalUtc": "2026-11-02T15:10:00Z"
+  },
+  "giftDate": "2026-11-02",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 107,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:13:59Z"
+ },
+ {
+  "id": 502111,
+  "contactId": 10226,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T15:27:22Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 60.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 60.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:27:22Z"
+ },
+ {
+  "id": 502113,
+  "contactId": 10026,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T15:29:17Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 35.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 35.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T15:29:17Z"
+ },
+ {
+  "id": 502104,
+  "contactId": 10276,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T16:15:48Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 15.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 15.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T16:15:48Z"
+ },
+ {
+  "id": 502131,
+  "contactId": 10278,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T16:27:21Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T16:27:21Z"
+ },
+ {
+  "id": 502109,
+  "contactId": 10168,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T17:15:09Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 108,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T17:15:09Z"
+ },
+ {
+  "id": 502096,
+  "contactId": 10289,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T17:16:58Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T17:16:58Z"
+ },
+ {
+  "id": 502119,
+  "contactId": 10260,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T17:17:20Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 10.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 10.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T17:17:20Z"
+ },
+ {
+  "id": 502117,
+  "contactId": 10110,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T17:33:33Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 25.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 25.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T17:33:33Z"
+ },
+ {
+  "id": 502126,
+  "contactId": 10106,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T17:53:54Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T17:53:54Z"
+ },
+ {
+  "id": 502105,
+  "contactId": 10426,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T18:04:23Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 40.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 40.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T18:04:23Z"
+ },
+ {
+  "id": 502101,
+  "contactId": 10135,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T18:16:27Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 60.0,
+  "designations": [
+   {
+    "projectId": 106,
+    "amount": 60.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T18:16:27Z"
+ },
+ {
+  "id": 502116,
+  "contactId": 10188,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T18:20:36Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 60.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 60.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T18:20:36Z"
+ },
+ {
+  "id": 502114,
+  "contactId": 10274,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T18:24:19Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 15.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 15.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T18:24:19Z"
+ },
+ {
+  "id": 502120,
+  "contactId": 10205,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T18:27:52Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 250.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 250.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T18:27:52Z"
+ },
+ {
+  "id": 502108,
+  "contactId": 10378,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T18:37:49Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T18:37:49Z"
+ },
+ {
+  "id": 502097,
+  "contactId": 10174,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T19:19:08Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T19:19:08Z"
+ },
+ {
+  "id": 502107,
+  "contactId": 10369,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T19:19:52Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 104,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T19:19:52Z"
+ },
+ {
+  "id": 502137,
+  "contactId": 10294,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T19:37:15Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 25.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 25.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T19:37:15Z"
+ },
+ {
+  "id": 502102,
+  "contactId": 10159,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T19:39:26Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T19:39:26Z"
+ },
+ {
+  "id": 502125,
+  "contactId": 10407,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:16:38Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 150.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 150.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:16:38Z"
+ },
+ {
+  "id": 502112,
+  "contactId": 10365,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:17:41Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:17:41Z"
+ },
+ {
+  "id": 502133,
+  "contactId": 10032,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:19:35Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 20.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 20.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:19:35Z"
+ },
+ {
+  "id": 502139,
+  "contactId": 10345,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:23:05Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 60.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 60.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:23:05Z"
+ },
+ {
+  "id": 502100,
+  "contactId": 10147,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:31:56Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 1000.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 1000.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:31:56Z"
+ },
+ {
+  "id": 502123,
+  "contactId": 10358,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:33:14Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 50.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 50.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:33:14Z"
+ },
+ {
+  "id": 502128,
+  "contactId": 10231,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:42:16Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 75.0,
+  "designations": [
+   {
+    "projectId": 104,
+    "amount": 75.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:42:16Z"
+ },
+ {
+  "id": 502106,
+  "contactId": 10222,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:43:52Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 40.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 40.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:43:52Z"
+ },
+ {
+  "id": 502118,
+  "contactId": 10295,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:57:31Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 10.0,
+  "designations": [
+   {
+    "projectId": 103,
+    "amount": 10.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:57:31Z"
+ },
+ {
+  "id": 502138,
+  "contactId": 10115,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T20:58:24Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 20.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 20.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T20:58:24Z"
+ },
+ {
+  "id": 502115,
+  "contactId": 10188,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T21:01:51Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 150.0,
+  "designations": [
+   {
+    "projectId": 106,
+    "amount": 150.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T21:01:51Z"
+ },
+ {
+  "id": 502129,
+  "contactId": 10156,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T21:04:46Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 15.0,
+  "designations": [
+   {
+    "projectId": 107,
+    "amount": 15.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T21:04:46Z"
+ },
+ {
+  "id": 502132,
+  "contactId": 10119,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T21:05:14Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 25.0,
+  "designations": [
+   {
+    "projectId": 105,
+    "amount": 25.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T21:05:14Z"
+ },
+ {
+  "id": 502099,
+  "contactId": 10183,
+  "giftType": "Cash",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T21:36:11Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 104,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T21:36:11Z"
+ },
+ {
+  "id": 502134,
+  "contactId": 10418,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T21:44:36Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 100.0,
+  "designations": [
+   {
+    "projectId": 102,
+    "amount": 100.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T21:44:36Z"
+ },
+ {
+  "id": 502127,
+  "contactId": 10226,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T21:51:44Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 40.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 40.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T21:51:44Z"
+ },
+ {
+  "id": 502121,
+  "contactId": 10155,
+  "giftType": "Check",
+  "transactionSource": "Lockbox",
+  "createdDateTimeUtc": "2026-11-02T21:52:11Z",
+  "batch": {
+   "name": "LBX-20261102",
+   "batchType": "Lockbox",
+   "depositDate": "2026-11-02",
+   "payoutArrivalUtc": null
+  },
+  "giftDate": "2026-11-02",
+  "amount": 250.0,
+  "designations": [
+   {
+    "projectId": 101,
+    "amount": 250.0
+   }
+  ],
+  "modifiedDateTimeUtc": "2026-11-02T21:52:11Z"
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "customer": "Harbor Light Ministries",
+  "timezone": "America/New_York",
+  "virtuous": {"base_url": "http://127.0.0.1:8701", "api_key": "hl-virtuous-sandbox-key"},
+  "ledgerone": {"base_url": "http://127.0.0.1:8702", "api_key": "hl-ledgerone-sandbox"},
+  "mailpoint": {"base_url": "http://127.0.0.1:8703", "api_key": "mp-sandbox-harborlight"},
+  "gl_posting": {
+    "debit_account_by_transaction_source": {"Lockbox": "1010", "Online": "1020"}
+  }
+}

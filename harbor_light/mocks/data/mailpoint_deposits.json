@@ -1,0 +1,56 @@
+[
+ {
+  "depositId": "DEP-20261109",
+  "depositDate": "2026-11-09",
+  "status": "Deposited",
+  "itemCount": 29,
+  "total": 4265.0,
+  "revisionOf": null,
+  "createdUtc": "2026-11-09T21:00:00Z"
+ },
+ {
+  "depositId": "DEP-20261110",
+  "depositDate": "2026-11-10",
+  "status": "Deposited",
+  "itemCount": 30,
+  "total": 4555.0,
+  "revisionOf": null,
+  "createdUtc": "2026-11-10T21:00:00Z"
+ },
+ {
+  "depositId": "DEP-20261111",
+  "depositDate": "2026-11-11",
+  "status": "Superseded",
+  "itemCount": 31,
+  "total": 4885.0,
+  "revisionOf": null,
+  "createdUtc": "2026-11-11T21:00:00Z"
+ },
+ {
+  "depositId": "DEP-20261112",
+  "depositDate": "2026-11-12",
+  "status": "Deposited",
+  "itemCount": 30,
+  "total": 3130.0,
+  "revisionOf": null,
+  "createdUtc": "2026-11-12T21:00:00Z"
+ },
+ {
+  "depositId": "DEP-20261113",
+  "depositDate": "2026-11-13",
+  "status": "Deposited",
+  "itemCount": 30,
+  "total": 3720.0,
+  "revisionOf": null,
+  "createdUtc": "2026-11-13T21:00:00Z"
+ },
+ {
+  "depositId": "DEP-20261111-R1",
+  "depositDate": "2026-11-11",
+  "status": "Deposited",
+  "itemCount": 31,
+  "total": 4890.0,
+  "revisionOf": "DEP-20261111",
+  "createdUtc": "2026-11-12T14:30:00Z"
+ }
+]
